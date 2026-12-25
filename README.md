@@ -1,4 +1,4 @@
-# Ballest Live
+# Ballest Live (EXPERIMENTAL BUILD)
 
 A Ballest plugin that opens a Steam code lobby, lets the host pick tracks and a game mode, and pulls everyone in the lobby into the same track. Players on the same track appear as coloured glowing balls with their name tag and a short trail in real time, on any official or workshop track.
 

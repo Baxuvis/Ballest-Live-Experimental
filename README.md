@@ -97,7 +97,6 @@ The host picks the number of rounds: `3`, `5` (default) or `7`.
 - **Refresh** reloads the list, for example after subscribing to a new map on Steam.
 - Picking a row selects it for the lobby; the selected track's picture is also shown on the main panel.
 - If you are only **joining** someone else's lobby, the host picks the map and your game downloads it automatically if needed.
-- Optional local list: if a `workshop_installed.txt` file (`id<TAB>title` per line) is placed in the plugin folder, the picker shows that list instead and turns on the **search** box to filter it by name. No such file is shipped.
 
 ## Files in this folder
 
